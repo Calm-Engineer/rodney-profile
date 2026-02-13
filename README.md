@@ -1,39 +1,39 @@
-# 👋 Hi, I'm Rodney — Calm Engineer
+## Hi, I’m Rodney (Calm Engineer) 👋  
+**Automation & Data Consultant (AI/Agents • n8n • Python • Dashboards)** — building calm, reliable systems that save teams time.
 
-AI & Data/Automation Consultant in training.  
-Building **Calm Engineer Copilot**, AI agents, and content systems.  
-Learning in public and experimenting with real-world workflows.
+I design and implement:
+- **AI agents** that execute multi-step business workflows with guardrails
+- **n8n + Python automations** that replace repetitive ops
+- **Analytics dashboards** that turn messy data into decisions
 
-## 🚀 Current Projects
+### What I’m working on
+**1) Calm Engineer Copilot**  
+My “AI clone” system for structured planning, execution, and decision support.
 
-### **1. Calm Engineer Copilot**
-My personal AI clone designed to think, plan, and execute with clarity and structure.
+**2) Agentic Automation Hub (Belvo Inc.)**  
+Productized automation building blocks for SMBs (Real Estate, Finance, Retail):
+- lead/CRM enrichment
+- reporting and research workflows
+- document extraction + data pipelines
+- ops reliability (retries, logs, healthchecks)
 
-### **2. Calm Engineer Agents**
-Agentic AI projects:
-- Business research agent
-- Data extraction agent
-- Content analysis agent
-- Automation prototypes
+**3) Content + Templates (Calm Engineer System)**  
+Reusable prompts, agent patterns, and workflow templates—built in public.
 
-### **3. Calm Engineer Content System**
-YouTube scripts, ideas, thumbnails, and templates.
+### Stack
+- **Python** (automation, data tooling)
+- **n8n** (iPaaS workflows, integrations)
+- **Agentic frameworks** (CrewAI / LangGraph)
+- **Local LLMs** (Ollama) + cloud models
+- **Data & BI** (Power BI / Tableau / SQL)
+- **Ops** (Windows Task Scheduler, logging, backups)
 
----
+### Current focus
+- Shipping small, reliable automations weekly  
+- Turning internal tools into **productized services**  
+- Building a portfolio of **reusable agent + workflow templates**
 
-## 🧰 Tech Stack
-- Python  
-- Jupyter / Data Analysis  
-- Agentic AI frameworks  
-- Prompt engineering  
-- HTML (testing & sandboxing)  
-- GitHub Projects for workflow management
-
----
-
-## 🎯 Mission
-Build:
-1. A powerful Calm Engineer Copilot  
-2. Agentic AI systems  
-3. A Data/AI consulting career  
-4. A content engine that documents the journey  
+### Contact
+- LinkedIn: *(add link)*
+- Email: *(add email)*  
+- Location: Ontario, Canada
